@@ -1,4 +1,6 @@
+[#colophon%nonfacing]
 = {book-title}
+:assembly-style: colophon
 
 (C) {revyear} {author}. All rights reserved. Version {revnumber}.
 

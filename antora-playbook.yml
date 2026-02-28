@@ -1,3 +1,8 @@
+antora:
+  extensions:
+  - require: '@antora/pdf-extension'
+    enabled: false
+    config_file: ./antora-assembler-pdf.yml
 runtime:
   cache_dir: ./.cache/antora
 site:
@@ -8,6 +13,12 @@ content:
       branches: HEAD
       start_path: src/docs/asciidoc
       edit_url: '{web_url}/edit/main/{path}'
+asciidoc:
+  attributes:
+    experimental: ''
+    listing-caption: Listing
+    idprefix: ''
+    idseparator: '-'
 ui:
   supplemental_files: ./src/docs/supplemental-ui
   bundle:

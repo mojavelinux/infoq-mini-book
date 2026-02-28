@@ -1,0 +1,12 @@
+assembly:
+  section_merge_strategy: fuse
+  insert_start_page: false
+  attributes:
+    toc: ''
+    #media: prepress
+    pdf-theme: screen
+    pdf-themesdir: src/docs/asciidoc/modules/ROOT/styles/pdf
+    pdf-fontsdir: src/docs/asciidoc/modules/ROOT/styles/pdf/fonts
+build:
+  command: bundle exec asciidoctor-pdf --sourcemap --trace -r ./src/main/ruby/asciidoctor-pdf-extensions.rb -a source-highlighter=rouge
+  keep_source: true

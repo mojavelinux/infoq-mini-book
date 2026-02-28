@@ -1,4 +1,5 @@
 = Preface
+:assembly-style: preface
 
 Why did you write this book?
 

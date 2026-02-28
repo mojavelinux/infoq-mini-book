@@ -10,9 +10,10 @@ asciidoc:
     author: Your Name
     revnumber: 1.0
     revyear: 2021
-    email: youremail@...
+    email: youremail@example.org
     subject: Whatever
     keywords: Something, Else
+    front-cover-image: image:cover.jpg[Front Cover,fit=fill]
     page-downloadable-asset-title: Download from
     page-downloadable-asset-keys: infoq
     page-downloadable-asset-infoq-link: https://infoq.com/minibooks/jhipster-mini-book-5

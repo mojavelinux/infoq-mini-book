@@ -1,7 +1,7 @@
 = My Book
 :book-title: {doctitle}
 :author: Your Name
-:email:  youremail@...
+:email: youremail@example.org
 :revnumber: 1.0
 :revdate: {docdate}
 :revyear: 2020
